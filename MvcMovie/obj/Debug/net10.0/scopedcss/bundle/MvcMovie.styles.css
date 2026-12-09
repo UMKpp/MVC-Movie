@@ -1,0 +1,93 @@
+/* /Views/Shared/_Layout.cshtml.rz.scp.css */
+.app-shell[b-0uvum7rpp4] {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+  background: #f5f7fb;
+  color: #17233b;
+}
+
+.app-header[b-0uvum7rpp4] {
+  background: #17233b;
+  color: #fff;
+}
+
+.app-nav[b-0uvum7rpp4], .app-footer-content[b-0uvum7rpp4] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+.app-nav[b-0uvum7rpp4] {
+  padding-block: 0.875rem;
+}
+
+.app-nav a[b-0uvum7rpp4],
+.app-nav a:hover[b-0uvum7rpp4],
+.app-nav a:focus-visible[b-0uvum7rpp4] {
+  text-decoration: none;
+}
+
+.app-brand[b-0uvum7rpp4] {
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  text-decoration: none;
+}
+
+.app-brand:hover[b-0uvum7rpp4] {
+  color: #dce7ff;
+}
+
+.app-nav-links[b-0uvum7rpp4] {
+  display: flex;
+  gap: 0.375rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.app-nav-links a[b-0uvum7rpp4] {
+  display: block;
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.5rem;
+  color: #e2e8f0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.app-nav-links a:hover[b-0uvum7rpp4],
+.app-nav-links a[aria-current][b-0uvum7rpp4] {
+  background: #304365;
+  color: #fff;
+}
+
+.app-header a:focus-visible[b-0uvum7rpp4] {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.app-main[b-0uvum7rpp4] {
+  flex: 1 0 auto;
+  padding-block: 1.5rem 2.5rem;
+}
+
+.app-footer[b-0uvum7rpp4] {
+  border-top: 1px solid #dbe3ee;
+  background: #eaf0f8;
+  color: #475569;
+}
+
+.app-footer-content[b-0uvum7rpp4] {
+  padding-block: 1.25rem;
+  font-size: 0.9rem;
+}
+
+.app-footer a[b-0uvum7rpp4] {
+  color: #2349a4;
+  font-weight: 600;
+}
