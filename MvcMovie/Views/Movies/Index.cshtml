@@ -1,0 +1,54 @@
+﻿@model IEnumerable<MvcMovie.Models.Movie>
+
+@{
+    ViewData["Title"] = "Movies";
+}
+
+<section class="movie-library" aria-labelledby="library-title">
+    <div class="movie-library-heading">
+        <h1 id="library-title">Movies</h1>
+        <a class="btn btn-primary movie-primary" asp-action="Create">Add movie</a>
+    </div>
+
+    @if (Model.Any())
+    {
+        <div class="movie-library-card table-responsive" tabindex="0" role="region" aria-label="Movie list">
+            <table class="table align-middle movie-library-table">
+                <thead>
+                    <tr>
+                        <th scope="col">@Html.DisplayNameFor(model => model.Title)</th>
+                        <th scope="col">@Html.DisplayNameFor(model => model.ReleaseDate)</th>
+                        <th scope="col">@Html.DisplayNameFor(model => model.Genre)</th>
+                        <th scope="col">@Html.DisplayNameFor(model => model.Price)</th>
+                        <th scope="col" class="text-end">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <th scope="row">@Html.DisplayFor(model => item.Title)</th>
+                            <td>@Html.DisplayFor(model => item.ReleaseDate)</td>
+                            <td>@Html.DisplayFor(model => item.Genre)</td>
+                            <td>@Html.DisplayFor(model => item.Price)</td>
+                            <td>
+                                <div class="movie-library-actions">
+                                    <a class="btn btn-sm btn-outline-secondary" asp-action="Details"
+                                       asp-route-id="@item.Id">Details</a>
+                                    <a class="btn btn-sm btn-outline-secondary" asp-action="Edit"
+                                       asp-route-id="@item.Id">Edit</a>
+                                    <a class="btn btn-sm btn-outline-danger" asp-action="Delete"
+                                       asp-route-id="@item.Id">Delete</a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <p class="movie-library-card movie-library-empty">No movies yet. Add a movie to start your list.</p>
+    }
+</section>
