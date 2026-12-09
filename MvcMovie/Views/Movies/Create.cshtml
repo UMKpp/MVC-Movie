@@ -1,0 +1,23 @@
+﻿@model MvcMovie.Models.Movie
+
+@{
+    ViewData["Title"] = "Add movie";
+}
+
+<section class="movie-editor" aria-labelledby="movie-editor-title">
+    <a class="movie-editor-back" asp-action="Index">&larr; Movies</a>
+    <div class="movie-editor-card">
+        <h1 id="movie-editor-title">Add movie</h1>
+        <form asp-action="Create" method="post">
+            <partial name="_MovieFields" model="Model" />
+            <div class="movie-editor-actions">
+                <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+                <button type="submit" class="btn btn-primary">Add movie</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
